@@ -2,14 +2,21 @@
 
 ## How it Works
 
+We use Vue 3 with the Composition API to provide an entire website/application in a single page.  This is done using a combination of Vue SFC's (Single File Components) which and the Vue Router to change the url in the browser without actually navigating to a new page.
+
 ### Core Functionality
-* [**Vue 3**](https://vuejs.org/guide/introduction.html) is the template engine with all the modern bells and whistles like automatically updating the display render as data changes.
-* [**Pinia**](https://pinia.vuejs.org/introduction.html) is used to privide **Data Stores** which allow us to load data that is reusable between pages without having to reload the data.
-* [**Vite**](https://vitejs.dev/guide/) is our **Frontend Tooling** system which provides a nice dev setup and handles building the project for production use.
-* [**Vue Router**](https://router.vuejs.org/installation.html) is used for **Routing** to trigger calling pages based on hhe url while all being in a single page).
+
+These are the libs which power the majority of the sites functionality.  You should at least breifly read opver each of them.
+
+* [**Vue 3**](https://vuejs.org/guide/introduction.html) is the **Template Engine** with all the modern bells and whistles like automatically updating the display render as data changes.
+* [**Pinia**](https://pinia.vuejs.org/introduction.html) is used to provide **Data Stores** which allow us to load data that is reusable between pages without having to reload the data.
+* [**Vue Router**](https://router.vuejs.org/installation.html) is used for **Routing** to trigger calling pages based on the url while all being in a single page).
 
 ### Additional Functionality
 
+This stuff provides good features but does not require you to really be famiiar with it.  Skip over these unless you find you need to know more about one of them for some reason.
+
+* [**Vite**](https://vitejs.dev/guide/) is our **Frontend Tooling** system which provides a nice dev setup and handles building the project for production use.
 * [**Vite PWA**](https://vite-pwa-org.netlify.app/guide/) automatically generates the the files needed so we are a [**PWA**](https://web.dev/learn/pwa/) (**Progressive Web App**).
 * [**Electron**](https://www.electronjs.org/) allows us to build a **Desktop App** for macOS, Windows, Linux, as well as Mobile Device versions. 
 * [**ESLint**](https://eslint.org/) is our **Linter** which can detect a wide range of problems your code.
