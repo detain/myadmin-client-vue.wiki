@@ -154,7 +154,7 @@
 | /vps/:id/restore                | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
-| /vps/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
+| /vps/order                      | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/download_backups  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/migration         | [ ]     | [ ]      | [ ]      | [ ]       |
