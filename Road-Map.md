@@ -74,6 +74,10 @@
 | /vps/:id/stop                   | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/view_desktop           | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/welcome_email          | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/backup                 | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/backups                | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/change_hostname        | [x]     | [x]      | [x]      | [x]       |
+| /vps/order                      | [x]     | [x]      | [x]      | [x]       |
 | /websites                       | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id                   | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/cancel            | [x]     | [x]      | [x]      | [x]       |
@@ -143,18 +147,14 @@
 | /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/backup                 | [ ]     | [x]      | [x]      | [ ]       |
-| /vps/:id/backups                | [ ]     | [x]      | [x]      | [ ]       |
-| /vps/:id/buy_hd_space           | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/change_hostname        | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/change_root_password   | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/reset_password         | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/restore                | [ ]     | [ ]      | [x]      | [ ]       |
-| /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
-| /vps/order                      | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
+| /vps/:id/buy_hd_space           | [ ]     | [ ]      | [ ]      | [ ]       |
+| /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/download_backups  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/migration         | [ ]     | [ ]      | [ ]      | [ ]       |
