@@ -96,7 +96,7 @@
 | /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
-| /affiliate/banners              | [ ]     | [x]      | [x]      | [ ]       |
+| /affiliate/banners              | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/landing_pg           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/payment_setup        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/rich_report          | [ ]     | [ ]      | [ ]      | [ ]       |
