@@ -65,6 +65,7 @@
 | /servers/:id                    | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/cancel             | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
+| /servers/:id/reverse_dns        | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/cancel                 | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/invoices               | [x]     | [x]      | [x]      | [x]       |
@@ -143,7 +144,6 @@
 | /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/:id/bandwidth_graph    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/:id/ipmi_live          | [ ]     | [ ]      | [ ]      | [ ]       |
-| /servers/:id/reverse_dns        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl                            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/:id                        | [ ]     | [ ]      | [ ]      | [ ]       |
