@@ -179,7 +179,7 @@
       * [ ] pagination
       * [ ] print/export
 * **1.0-stable** MileStone
-  * [ ] setup github actions and hooks for automated testing
+  * [x] setup github actions and hooks for automated testing
   * [ ] make sure affiliate tracking still works
   * [ ] analytics
   * [ ] minimize api fields in requests/responses and filter them for security
@@ -190,11 +190,11 @@
   * [ ] utilize the form validation stuff
   * [ ] replace jquery type calls with built in template handling and such
   * [ ] bs5/adminlte4 https://github.com/coliff/bootstrap-5-migrate-tool/blob/main/gulpfile.js  https://gist.github.com/Juan-escobar94/f76535a1264ac6f7251c643af50c184d
-  * [ ] capacitor
+  * [x] capacitor
     * [x] android build
-    * [ ] ios build
+    * [x] ios build
   * [x] electron build
     * [x] windows/linux/mac builds
-    * [ ] automated builds
+    * [x] automated builds
     * [x] js/css assets loaded locally
 
