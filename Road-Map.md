@@ -13,6 +13,7 @@
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
 | /dns/:id                        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate                      | [x]     |          |          | [x]       |
+| /affiliate/banners              | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/faq                  | [x]     |          |          | [x]       |
 | /affiliate/status_legend        | [x]     |          |          | [x]       |
 | /affiliate/tos                  | [x]     |          |          | [x]       |
@@ -47,6 +48,19 @@
 | /qs/:id/cancel                  | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/invoices                | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/welcome_email           | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/backup                  | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/backups                 | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/change_timezone         | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/eject_cd                | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/insert_cd               | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/reinstall_os            | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/reset_password          | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/restart                 | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/reverse_dns             | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/setup_vnc               | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/start                   | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/stop                    | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/view_desktop            | [x]     | [x]      | [x]      | [x]       |
 | /servers                        | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id                    | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/cancel             | [x]     | [x]      | [x]      | [x]       |
@@ -57,6 +71,8 @@
 | /ssl/:id/welcome_email          | [x]     | [x]      | [x]      | [x]       |
 | /vps                            | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id                        | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/change_root_password   | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/reset_password         | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/block_smtp             | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/cancel                 | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/change_timezone        | [x]     | [x]      | [x]      | [x]       |
@@ -96,7 +112,6 @@
 | /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
-| /affiliate/banners              | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/landing_pg           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/payment_setup        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/rich_report          | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -122,21 +137,8 @@
 | /mail/:id/alerts                | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deny_rules            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/order                     | [ ]     | [ ]      | [ ]      | [ ]       |
-| /qs/:id/backup                  | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/backups                 | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/change_timezone         | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/eject_cd                | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/insert_cd               | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/reinstall_os            | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/reset_password          | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/restart                 | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/:id/restore                 | [ ]     | [ ]      | [ ]      | [ ]       |
-| /qs/:id/reverse_dns             | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/setup_vnc               | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/start                   | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/stop                    | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/:id/view_desktop            | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/:id/bandwidth_graph    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/:id/ipmi_live          | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -147,9 +149,7 @@
 | /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/change_root_password   | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
-| /vps/:id/reset_password         | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/restore                | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
