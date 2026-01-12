@@ -100,6 +100,7 @@
 | /websites/:id/invoices          | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/login             | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
+| /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
 | /register                       | [x]     | [ ]      | [ ]      |           |
 | /account/username               | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -158,7 +159,6 @@
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/download_backups  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/migration         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /websites/:id/reverse_dns       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 
 
