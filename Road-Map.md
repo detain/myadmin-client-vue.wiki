@@ -21,6 +21,7 @@
 | /affiliate/payment_setup        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/rich_report          | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/sales_graph          | [x]     | [x]      | [x]      | [x]       |
+| /affiliate/traffic_graph        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/web_traffic          | [x]     | [x]      | [x]      | [x]       |
 | /backups                        | [x]     | [x]      | [x]      | [x]       |
 | /backups/:id                    | [x]     | [x]      | [x]      | [x]       |
@@ -121,7 +122,6 @@
 | /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /affiliate/traffic_graph        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/contact            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/nameservers        | [ ]     | [ ]      | [ ]      | [ ]       |
