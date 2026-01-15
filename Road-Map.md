@@ -60,6 +60,7 @@
 | /qs/:id/insert_cd               | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/reinstall_os            | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/reset_password          | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/restore                 | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/restart                 | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/reverse_dns             | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/setup_vnc               | [x]     | [x]      | [x]      | [x]       |
@@ -93,6 +94,7 @@
 | /vps/:id/restart                | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/reinstall_os           | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/reverse_dns            | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/restore                | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/setup_vnc              | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/start                  | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/stop                   | [x]     | [x]      | [x]      | [x]       |
@@ -141,7 +143,6 @@
 | /mail/:id/alerts                | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deny_rules            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/order                     | [ ]     | [ ]      | [ ]      | [ ]       |
-| /qs/:id/restore                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -151,7 +152,6 @@
 | /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
-| /vps/:id/restore                | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/buy_hd_space           | [ ]     | [ ]      | [ ]      | [ ]       |
