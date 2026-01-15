@@ -146,11 +146,6 @@
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl                            | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id                        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -161,6 +156,14 @@
 | /websites/:id/migration         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 
+* Not needed
+| Url                             | Working | API Call | API Spec | Breadcrum |
+|---------------------------------|---------|----------|----------|-----------|
+| /ssl                            | [ ]     | [ ]      | [ ]      | [ ]       |
+| /ssl/:id                        | [ ]     | [ ]      | [ ]      | [ ]       |
+| /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
+| /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
+| /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
 
 ### TODO Road-Map
 
