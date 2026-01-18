@@ -48,6 +48,7 @@
 | /mail/:id/cancel                | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/welcome_email         | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/deny_rules            | [x]     | [x]      | [x]      | [x]       |
 | /qs                             | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id                         | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/cancel                  | [x]     | [x]      | [x]      | [x]       |
@@ -141,7 +142,11 @@
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/alerts                | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/deny_rules            | [ ]     | [ ]      | [ ]      | [ ]       |
+| /mail/:id/delist                | [ ]     | [ ]      | [ ]      | [ ]       |
+| /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
+| /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
+| /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
+| /mail/:id/reset_password        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/order                     | [ ]     | [ ]      | [ ]      | [ ]       |
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
 | /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
