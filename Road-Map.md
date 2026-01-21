@@ -47,10 +47,12 @@
 | /mail/:id                       | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/cancel                | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/reset_password        | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/welcome_email         | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/deny_rules            | [x]     | [x]      | [x]      | [x]       |
 | /qs                             | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id                         | [x]     | [x]      | [x]      | [x]       |
+| /qs/order                       | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/cancel                  | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/invoices                | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/welcome_email           | [x]     | [x]      | [x]      | [x]       |
@@ -146,10 +148,8 @@
 | /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/reset_password        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/order                     | [ ]     | [ ]      | [ ]      | [ ]       |
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
-| /qs/order                       | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
 | /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
