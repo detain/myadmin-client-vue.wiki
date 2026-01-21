@@ -37,6 +37,7 @@
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/cancel        | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/invoices      | [x]     | [x]      | [x]      | [x]       |
+| /floating_ips/order             | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/welcome_email | [x]     | [x]      | [x]      | [x]       |
 | /licenses                       | [x]     | [x]      | [x]      | [x]       |
 | /licenses/:id                   | [x]     | [x]      | [x]      | [x]       |
@@ -46,6 +47,7 @@
 | /mail                           | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id                       | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/cancel                | [x]     | [x]      | [x]      | [x]       |
+| /mail/order                     | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/reset_password        | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/welcome_email         | [x]     | [x]      | [x]      | [x]       |
@@ -138,7 +140,6 @@
 | /domains/order/:domain/:regType | [ ]     | [ ]      | [ ]      | [ ]       |
 | /floating_ips/:id               | [ ]     | [ ]      | [ ]      | [ ]       |
 | /floating_ips/:id/change_ip     | [ ]     | [ ]      | [ ]      | [ ]       |
-| /floating_ips/order             | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/:id/change_ip         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -148,7 +149,6 @@
 | /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/order                     | [ ]     | [ ]      | [ ]      | [ ]       |
 | /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/change_webuzo_password | [ ]     | [ ]      | [x]      | [ ]       |
