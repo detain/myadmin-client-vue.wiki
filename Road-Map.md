@@ -115,6 +115,7 @@
 | /websites/:id/invoices          | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/download_backups  | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/login             | [x]     | [x]      | [x]      | [x]       |
+| /websites/:id/migration         | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
 | /register                       | [x]     | [ ]      | [ ]      |           |
@@ -158,7 +159,6 @@
 | /vps/:id/buy_hd_space           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
-| /websites/:id/migration         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 
 * Not needed
