@@ -32,6 +32,7 @@
 | /domains                        | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id                    | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/cancel             | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/nameservers        | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
@@ -137,7 +138,6 @@
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/contact            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/nameservers        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
