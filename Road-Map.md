@@ -47,6 +47,7 @@
 | /licenses/:id                   | [x]     | [x]      | [x]      | [x]       |
 | /licenses/:id/cancel            | [x]     | [x]      | [x]      | [x]       |
 | /licenses/:id/invoices          | [x]     | [x]      | [x]      | [x]       |
+| /licenses/:id/change_ip         | [X]     | [X]      | [X]      | [X]       |
 | /licenses/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /mail                           | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id                       | [x]     | [x]      | [x]      | [x]       |
@@ -147,8 +148,6 @@
 | /domains/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order/:domain          | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order/:domain/:regType | [ ]     | [ ]      | [ ]      | [ ]       |
-| /licenses/:id/change_ip         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/delist                | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -165,6 +164,7 @@
 
 | Url                             | Working | API Call | API Spec | Breadcrum |
 |---------------------------------|---------|----------|----------|-----------|
+| /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl                            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/:id                        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
