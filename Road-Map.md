@@ -74,6 +74,7 @@
 | /qs/:id/restart                 | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/reverse_dns             | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/setup_vnc               | [x]     | [x]      | [x]      | [x]       |
+| /qs/:id/traffic_usage           | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/start                   | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/stop                    | [x]     | [x]      | [x]      | [x]       |
 | /qs/:id/view_desktop            | [x]     | [x]      | [x]      | [x]       |
@@ -109,6 +110,7 @@
 | /vps/:id/start                  | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/change_webuzo_password | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/buy_hd_space           | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/traffic_usage          | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/stop                   | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/view_desktop           | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/welcome_email          | [x]     | [x]      | [x]      | [x]       |
@@ -153,9 +155,7 @@
 | /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /qs/:id/traffic_usage           | [ ]     | [x]      | [x]      | [ ]       |
 | /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/traffic_usage          | [ ]     | [x]      | [x]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
