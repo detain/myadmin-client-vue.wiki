@@ -49,6 +49,7 @@
 | /licenses/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /mail                           | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id                       | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/alerts                | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/cancel                | [x]     | [x]      | [x]      | [x]       |
 | /mail/order                     | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
@@ -148,7 +149,6 @@
 | /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/alerts                | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/delist                | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
