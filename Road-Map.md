@@ -33,6 +33,7 @@
 | /domains/:id                    | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/cancel             | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/nameservers        | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/contact            | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
@@ -137,7 +138,6 @@
 | /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/contact            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
@@ -173,7 +173,7 @@
 
 ### TODO Road-Map
 
-* **1.0-alpha** MileStone
+* **1.0-alpha** Milestone
   * order service pages
     * [ ] server
     * [ ] domain
@@ -187,14 +187,14 @@
       * [ ] sorting
       * [ ] pagination
       * [ ] print/export
-* **1.0-stable** MileStone
-  * [x] setup github actions and hooks for automated testing
+* **1.0-stable** Milestone
+  * [x] setup GitHub actions and hooks for automated testing
   * [ ] make sure affiliate tracking still works
   * [ ] analytics
-  * [ ] minimize api fields in requests/responses and filter them for security
-  * [ ] api finalized
+  * [ ] minimize API fields in requests/responses and filter them for security
+  * [ ] API finalized
 * Future Tasks
-  * [x] improve webpacking
+  * [x] improve web-packing
   * [ ] move type definitions into /types?
   * [ ] utilize the form validation stuff
   * [ ] replace jquery type calls with built in template handling and such
@@ -206,4 +206,3 @@
     * [x] windows/linux/mac builds
     * [x] automated builds
     * [x] js/css assets loaded locally
-
