@@ -35,6 +35,8 @@
 | /domains/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
+| /floating_ips/:id               | [x]     | [x]      | [x]      | [x]       |
+| /floating_ips/:id/change_ip     | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/cancel        | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/invoices      | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/order             | [x]     | [x]      | [x]      | [x]       |
@@ -142,8 +144,6 @@
 | /domains/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order/:domain          | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order/:domain/:regType | [ ]     | [ ]      | [ ]      | [ ]       |
-| /floating_ips/:id               | [ ]     | [ ]      | [ ]      | [ ]       |
-| /floating_ips/:id/change_ip     | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/:id/change_ip         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
