@@ -10,6 +10,8 @@
 | /account/info                   | [x]     | [x]      | [x]      | [x]       |
 | /account/pass                   | [x]     | [x]      | [x]      | [x]       |
 | /account/settings               | [x]     |          |          | [x]       |
+| /account/username               | [x]     | [x]      | [x]      | [x]       |
+| /prepays                        | [x]     | [x]      | [x]      | [x]       |
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
 | /payment_types                  | [x]     | [x]      | [x]      | [x]       |
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
@@ -131,10 +133,8 @@
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
 | /register                       | [x]     | [ ]      | [ ]      |           |
-| /account/username               | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
-| /prepays                        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 | /tickets                        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
