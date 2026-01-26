@@ -11,6 +11,7 @@
 | /account/pass                   | [x]     | [x]      | [x]      | [x]       |
 | /account/settings               | [x]     |          |          | [x]       |
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
+| /payment_types                  | [x]     | [x]      | [x]      | [x]       |
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
 | /dns/:id                        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate                      | [x]     |          |          | [x]       |
@@ -133,7 +134,6 @@
 | /account/username               | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
-| /payment_types                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /prepays                        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 | /tickets                        | [ ]     | [ ]      | [ ]      | [ ]       |
