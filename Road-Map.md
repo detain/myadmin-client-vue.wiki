@@ -14,6 +14,7 @@
 | /prepays                        | [x]     | [x]      | [x]      | [x]       |
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
 | /payment_types                  | [x]     | [x]      | [x]      | [x]       |
+| /tickets                        | [x]     | [x]      | [x]      | [x]       |
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
 | /dns/:id                        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate                      | [x]     |          |          | [x]       |
@@ -136,7 +137,6 @@
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
-| /tickets                        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
