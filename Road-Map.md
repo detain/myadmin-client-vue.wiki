@@ -15,6 +15,7 @@
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
 | /payment_types                  | [x]     | [x]      | [x]      | [x]       |
 | /tickets                        | [x]     | [x]      | [x]      | [x]       |
+| /tickets/new                    | [x]     | [x]      | [x]      | [x]       |
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
 | /dns/:id                        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate                      | [x]     |          |          | [x]       |
@@ -138,7 +139,6 @@
 | /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 | /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
-| /tickets/new                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
