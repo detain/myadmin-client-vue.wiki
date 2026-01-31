@@ -16,10 +16,12 @@
 | /payment_types                  | [x]     | [x]      | [x]      | [x]       |
 | /tickets                        | [x]     | [x]      | [x]      | [x]       |
 | /tickets/new                    | [x]     | [x]      | [x]      | [x]       |
+| /tickets/:id                    | [x]     | [x]      | [x]      | [x]       |
 | /dns                            | [x]     | [x]      | [x]      | [x]       |
 | /dns/:id                        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate                      | [x]     |          |          | [x]       |
 | /affiliate/banners              | [x]     | [x]      | [x]      | [x]       |
+| /affiliate/banners/:id          | [x]     |          |          | [x]       |
 | /affiliate/faq                  | [x]     |          |          | [x]       |
 | /affiliate/status_legend        | [x]     |          |          | [x]       |
 | /affiliate/tos                  | [x]     |          |          | [x]       |
@@ -138,8 +140,6 @@
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
-| /tickets/:id                    | [ ]     | [ ]      | [ ]      | [ ]       |
-| /affiliate/banner/:id           | [ ]     |          |          | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
