@@ -65,6 +65,8 @@
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/log                   | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/stats                 | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/delist                | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/deliverability        | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/reset_password        | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/welcome_email         | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/deny_rules            | [x]     | [x]      | [x]      | [x]       |
@@ -153,8 +155,6 @@
 | /domains/order/:domain/:regType | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/delist                | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
