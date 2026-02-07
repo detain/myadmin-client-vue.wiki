@@ -63,6 +63,8 @@
 | /mail/:id/cancel                | [x]     | [x]      | [x]      | [x]       |
 | /mail/order                     | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/invoices              | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/log                   | [x]     | [x]      | [x]      | [x]       |
+| /mail/:id/stats                 | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/reset_password        | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/welcome_email         | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/deny_rules            | [x]     | [x]      | [x]      | [x]       |
@@ -94,6 +96,7 @@
 | /servers/:id/reverse_dns        | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/bandwidth_graph    | [x]     | [x]      | [x]      | [x]       |
+| /servers/order                  | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/ipmi_live          | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/cancel                 | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/invoices               | [x]     | [x]      | [x]      | [x]       |
@@ -151,10 +154,8 @@
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/delist                | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/log                   | [ ]     | [ ]      | [ ]      | [ ]       |
-| /mail/:id/stats                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /mail/:id/deliverability        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /servers/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
+| /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
