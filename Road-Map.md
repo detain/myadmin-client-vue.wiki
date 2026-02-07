@@ -125,6 +125,8 @@
 | /vps/:id/change_webuzo_password | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/buy_hd_space           | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/traffic_usage          | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/slices                 | [x]     | [x]      | [x]      | [x]       |
+| /vps/:id/buy_ip                 | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/stop                   | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/view_desktop           | [x]     | [x]      | [x]      | [x]       |
 | /vps/:id/welcome_email          | [x]     | [x]      | [x]      | [x]       |
@@ -156,8 +158,6 @@
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/slices                 | [ ]     | [ ]      | [ ]      | [ ]       |
-| /vps/:id/buy_ip                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 
