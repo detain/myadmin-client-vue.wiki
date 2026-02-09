@@ -135,6 +135,7 @@
 | /vps/:id/change_hostname        | [x]     | [x]      | [x]      | [x]       |
 | /vps/order                      | [x]     | [x]      | [x]      | [x]       |
 | /websites                       | [x]     | [x]      | [x]      | [x]       |
+| /websites/order                 | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id                   | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/cancel            | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/invoices          | [x]     | [x]      | [x]      | [x]       |
@@ -159,7 +160,6 @@
 | /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
-| /websites/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 
 * Not needed
 
