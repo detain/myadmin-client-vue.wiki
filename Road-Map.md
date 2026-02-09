@@ -154,10 +154,7 @@
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/order/:domain          | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/order/:domain/:regType | [ ]     | [ ]      | [ ]      | [ ]       |
 | /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
-| /licenses/order/:catTag         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
