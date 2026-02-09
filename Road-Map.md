@@ -57,6 +57,7 @@
 | /licenses/:id/invoices          | [x]     | [x]      | [x]      | [x]       |
 | /licenses/:id/change_ip         | [X]     | [X]      | [X]      | [X]       |
 | /licenses/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
+| /licenses/order                 | [x]     | [x]      | [x]      | [x]       |
 | /mail                           | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id                       | [x]     | [x]      | [x]      | [x]       |
 | /mail/:id/alerts                | [x]     | [x]      | [x]      | [x]       |
@@ -154,7 +155,6 @@
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /licenses/order                 | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
