@@ -44,6 +44,7 @@
 | /domains/:id/contact            | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
+| /domains/order                  | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id               | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id/change_ip     | [x]     | [x]      | [x]      | [x]       |
@@ -154,7 +155,6 @@
 | /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/order                  | [ ]     | [ ]      | [ ]      | [ ]       |
 | /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
