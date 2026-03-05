@@ -101,6 +101,7 @@
 | /servers/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/bandwidth_graph    | [x]     | [x]      | [x]      | [x]       |
 | /servers/order                  | [x]     | [x]      | [x]      | [x]       |
+| /servers/dedicated              | [x]     | [x]      | [x]      | [x]       |
 | /servers/:id/ipmi_live          | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/cancel                 | [x]     | [x]      | [x]      | [x]       |
 | /ssl/:id/invoices               | [x]     | [x]      | [x]      | [x]       |
@@ -155,7 +156,6 @@
 | /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /servers/dedicated              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
 * Not needed
