@@ -170,7 +170,8 @@
       * [ ] pagination
       * [ ] print/export
 * **1.0-stable** Milestone
-  * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free- collection) to improve size
+  * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free-collection) to improve size
+
   * [x] setup GitHub actions and hooks for automated testing
   * [ ] make sure affiliate tracking still works
   * [ ] analytics
@@ -181,3 +182,14 @@
   * [ ] utilize the form validation stuff
   * [ ] replace jquery type calls with built in template handling and such
   * [ ] bs5/adminlte4 https://github.com/coliff/bootstrap-5-migrate-tool/blob/main/gulpfile.js  https://gist.github.com/Juan-escobar94/f76535a1264ac6f7251c643af50c184d
+
+### Links
+
+* [Debugging | electron-vite](https://electron-vite.org/guide/debugging)
+* [Capacitor Plugins | Capacitor Documentation](https://capacitorjs.com/docs/plugins)
+* [Common Errors | Guide | Vitest](https://vitest.dev/guide/common-errors.html)
+* [TypeScript with Composition API | Vue.js](https://vuejs.org/guide/typescript/composition-api.html)
+* [defineColadaLoader() | Vue Router](https://router.vuejs.org/data-loaders/colada/)
+* [Quick Start | Pinia Colada](https://pinia-colada.esm.dev/quick-start.html)
+* [Introduction | Pinia](https://pinia.vuejs.org/introduction.html)
+* [Lazy loading | Vue I18n](https://vue-i18n.intlify.dev/guide/advanced/lazy)
