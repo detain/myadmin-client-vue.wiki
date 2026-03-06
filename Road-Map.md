@@ -11,6 +11,7 @@
 | /account/pass                   | [x]     | [x]      | [x]      | [x]       |
 | /account/settings               | [x]     |          |          | [x]       |
 | /account/username               | [x]     | [x]      | [x]      | [x]       |
+| /cart/::iids                    | [x]     | [x]      | [x]      | [x]       |
 | /prepays                        | [x]     | [x]      | [x]      | [x]       |
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
 | /payment_types                  | [x]     | [x]      | [x]      | [x]       |
@@ -149,7 +150,6 @@
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
 | /register                       | [x]     | [ ]      | [ ]      |           |
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
-| /cart/::iids                    | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
