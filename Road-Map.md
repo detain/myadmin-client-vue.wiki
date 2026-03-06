@@ -13,6 +13,47 @@
 | /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
+
+### TODO Road-Map
+
+* **1.0-beta** MileStone
+  * [ ] update response codes to match table below
+  * [ ] loading / no entries messages
+  * services list pages
+    * datatables or equivalent
+      * [x] filtering
+      * [ ] sorting
+      * [ ] pagination
+      * [ ] print/export
+* **1.0-stable** Milestone
+  * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free-collection) to improve size
+
+  * [x] setup GitHub actions and hooks for automated testing
+  * [ ] make sure affiliate tracking still works
+  * [ ] analytics
+  * [ ] minimize API fields in requests/responses and filter them for security
+  * [ ] API finalized
+* Future Tasks
+  * [ ] move type definitions into /types?
+  * [ ] utilize the form validation stuff
+  * [ ] replace jquery type calls with built in template handling and such
+  * [ ] bs5/adminlte4 https://github.com/coliff/bootstrap-5-migrate-tool/blob/main/gulpfile.js  https://gist.github.com/Juan-escobar94/f76535a1264ac6f7251c643af50c184d
+
+### Links
+
+* [Debugging | electron-vite](https://electron-vite.org/guide/debugging)
+* [Capacitor Plugins | Capacitor Documentation](https://capacitorjs.com/docs/plugins)
+* [Common Errors | Guide | Vitest](https://vitest.dev/guide/common-errors.html)
+* [TypeScript with Composition API | Vue.js](https://vuejs.org/guide/typescript/composition-api.html)
+* [defineColadaLoader() | Vue Router](https://router.vuejs.org/data-loaders/colada/)
+* [Quick Start | Pinia Colada](https://pinia-colada.esm.dev/quick-start.html)
+* [Introduction | Pinia](https://pinia.vuejs.org/introduction.html)
+* [Lazy loading | Vue I18n](https://vue-i18n.intlify.dev/guide/advanced/lazy)
+
+### Completed Pages
+
+| Url                             | Working | API Call | API Spec | Breadcrum |
+|---------------------------------|---------|----------|----------|-----------|
 | /                               | [x]     | [x]      | [x]      | [x]       |
 | /login                          | [x]     | [x]      | [x]      |           |
 | /sudo/:sessionId                | [x]     |          |          |           |
@@ -157,39 +198,3 @@
 | /websites/:id/migration         | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
-
-### TODO Road-Map
-
-* **1.0-beta** MileStone
-  * [ ] update response codes to match table below
-  * [ ] loading / no entries messages
-  * services list pages
-    * datatables or equivalent
-      * [x] filtering
-      * [ ] sorting
-      * [ ] pagination
-      * [ ] print/export
-* **1.0-stable** Milestone
-  * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free-collection) to improve size
-
-  * [x] setup GitHub actions and hooks for automated testing
-  * [ ] make sure affiliate tracking still works
-  * [ ] analytics
-  * [ ] minimize API fields in requests/responses and filter them for security
-  * [ ] API finalized
-* Future Tasks
-  * [ ] move type definitions into /types?
-  * [ ] utilize the form validation stuff
-  * [ ] replace jquery type calls with built in template handling and such
-  * [ ] bs5/adminlte4 https://github.com/coliff/bootstrap-5-migrate-tool/blob/main/gulpfile.js  https://gist.github.com/Juan-escobar94/f76535a1264ac6f7251c643af50c184d
-
-### Links
-
-* [Debugging | electron-vite](https://electron-vite.org/guide/debugging)
-* [Capacitor Plugins | Capacitor Documentation](https://capacitorjs.com/docs/plugins)
-* [Common Errors | Guide | Vitest](https://vitest.dev/guide/common-errors.html)
-* [TypeScript with Composition API | Vue.js](https://vuejs.org/guide/typescript/composition-api.html)
-* [defineColadaLoader() | Vue Router](https://router.vuejs.org/data-loaders/colada/)
-* [Quick Start | Pinia Colada](https://pinia-colada.esm.dev/quick-start.html)
-* [Introduction | Pinia](https://pinia.vuejs.org/introduction.html)
-* [Lazy loading | Vue I18n](https://vue-i18n.intlify.dev/guide/advanced/lazy)
