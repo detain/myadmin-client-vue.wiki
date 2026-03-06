@@ -4,6 +4,15 @@
 
 | Url                             | Working | API Call | API Spec | Breadcrum |
 |---------------------------------|---------|----------|----------|-----------|
+| /register                       | [x]     | [ ]      | [ ]      |           |
+| /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
+| /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
+| /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
+| /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
+| /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
+| /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
+| /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
+| /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 | /                               | [x]     | [x]      | [x]      | [x]       |
 | /login                          | [x]     | [x]      | [x]      |           |
 | /sudo/:sessionId                | [x]     |          |          |           |
@@ -148,15 +157,6 @@
 | /websites/:id/migration         | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
-| /register                       | [x]     | [ ]      | [ ]      |           |
-| /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
-| /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
-| /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
 ### TODO Road-Map
 
