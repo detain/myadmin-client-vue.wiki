@@ -170,6 +170,7 @@
       * [ ] pagination
       * [ ] print/export
 * **1.0-stable** Milestone
+  * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free- collection) to improve size
   * [x] setup GitHub actions and hooks for automated testing
   * [ ] make sure affiliate tracking still works
   * [ ] analytics
