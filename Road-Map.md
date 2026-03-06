@@ -158,24 +158,8 @@
 | /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
 | /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
-* Not needed
-
-| Url                             | Working | API Call | API Spec | Breadcrum |
-|---------------------------------|---------|----------|----------|-----------|
-| /licenses/:id/change_os         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl                            | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id                        | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id/change_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/:id/resend_approver_email  | [ ]     | [ ]      | [ ]      | [ ]       |
-| /ssl/order                      | [ ]     | [ ]      | [ ]      | [ ]       |
-
 ### TODO Road-Map
 
-* **1.0-alpha** Milestone
-  * order service pages
-    * [ ] server
-    * [ ] domain
-  * [ ] cart/iids parsed and handled
 * **1.0-beta** MileStone
   * [ ] update response codes to match table below
   * [ ] loading / no entries messages
@@ -192,15 +176,7 @@
   * [ ] minimize API fields in requests/responses and filter them for security
   * [ ] API finalized
 * Future Tasks
-  * [x] improve web-packing
   * [ ] move type definitions into /types?
   * [ ] utilize the form validation stuff
   * [ ] replace jquery type calls with built in template handling and such
   * [ ] bs5/adminlte4 https://github.com/coliff/bootstrap-5-migrate-tool/blob/main/gulpfile.js  https://gist.github.com/Juan-escobar94/f76535a1264ac6f7251c643af50c184d
-  * [x] capacitor
-    * [x] android build
-    * [x] ios build
-  * [x] electron build
-    * [x] windows/linux/mac builds
-    * [x] automated builds
-    * [x] js/css assets loaded locally
