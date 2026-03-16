@@ -5,7 +5,6 @@
 | Url                             | Working | API Call | API Spec | Breadcrum |
 |---------------------------------|---------|----------|----------|-----------|
 | /register                       | [x]     | [ ]      | [ ]      |           |
-| /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 
 ### TODO Road-Map
@@ -55,6 +54,7 @@
 | /account/pass                   | [x]     | [x]      | [x]      | [x]       |
 | /account/settings               | [x]     |          |          | [x]       |
 | /account/username               | [x]     | [x]      | [x]      | [x]       |
+| /cart                           | [x]     | [x]      | [x]      | [x]       |
 | /cart/::iids                    | [x]     | [x]      | [x]      | [x]       |
 | /prepays                        | [x]     | [x]      | [x]      | [x]       |
 | /invoices                       | [x]     | [x]      | [x]      | [x]       |
