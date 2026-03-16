@@ -8,11 +8,6 @@
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
 | /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/dnssec             | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/renew              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/transfer           | [ ]     | [ ]      | [ ]      | [ ]       |
-| /domains/:id/whois              | [ ]     | [ ]      | [ ]      | [ ]       |
-| /websites/:id/buy_ip            | [ ]     | [ ]      | [ ]      | [ ]       |
 
 ### TODO Road-Map
 
@@ -95,6 +90,10 @@
 | /domains/:id/contact            | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/invoices           | [x]     | [x]      | [x]      | [x]       |
 | /domains/:id/welcome_email      | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/dnssec             | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/renew              | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/transfer           | [x]     | [x]      | [x]      | [x]       |
+| /domains/:id/whois              | [x]     | [x]      | [x]      | [x]       |
 | /domains/order                  | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips                   | [x]     | [x]      | [x]      | [x]       |
 | /floating_ips/:id               | [x]     | [x]      | [x]      | [x]       |
@@ -197,4 +196,5 @@
 | /websites/:id/login             | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/migration         | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/welcome_email     | [x]     | [x]      | [x]      | [x]       |
+| /websites/:id/buy_ip            | [x]     | [x]      | [x]      | [x]       |
 | /websites/:id/reverse_dns       | [x]     | [x]      | [x]      | [x]       |
