@@ -10,14 +10,15 @@
 ### TODO Road-Map
 
 * **1.0-beta** MileStone
-  * [ ] update response codes to match table below
+  * [x] update response codes to match table below
   * [ ] loading / no entries messages
   * services list pages
     * datatables or equivalent
       * [x] filtering
-      * [ ] sorting
-      * [ ] pagination
-      * [ ] print/export
+      * [x] sorting
+      * [x] pagination
+      * [x] print
+      * [ ] export
 * **1.0-stable** Milestone
   * [ ] use [vue-fontawesome](https://docs-v5.fontawesome.com/web/use-with/vue/add-icons) to load the [icons](https://fontawesome.com/v5/search?ic=free-collection) to improve size
 
