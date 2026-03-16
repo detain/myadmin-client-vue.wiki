@@ -7,7 +7,6 @@
 | /register                       | [x]     | [ ]      | [ ]      |           |
 | /cart                           | [ ]     | [ ]      | [ ]      | [ ]       |
 | /pay/:method/:invoices          | [ ]     | [x]      | [x]      | [ ]       |
-| /affiliate/sales_report         | [ ]     | [ ]      | [ ]      | [ ]       |
 
 ### TODO Road-Map
 
@@ -72,6 +71,7 @@
 | /affiliate/status_legend        | [x]     |          |          | [x]       |
 | /affiliate/tos                  | [x]     |          |          | [x]       |
 | /affiliate/landing_pg           | [x]     | [x]      | [x]      | [x]       |
+| /affiliate/sales_report         | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/payment_setup        | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/rich_report          | [x]     | [x]      | [x]      | [x]       |
 | /affiliate/sales_graph          | [x]     | [x]      | [x]      | [x]       |
