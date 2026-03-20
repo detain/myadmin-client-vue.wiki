@@ -4,8 +4,6 @@
 
 **Authentication**
 - [[Login]]
-- [[Register]]
-- [[Sudo]]
 
 **Dashboard**
 - [[Client-Home]]
