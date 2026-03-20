@@ -8,8 +8,6 @@ The InterServer MyAdmin Client is a Vue 3 single-page application that serves as
 
 ### Authentication
 - [[Login]] - Sign in and sign up
-- [[Register]] - Account registration (legacy)
-- [[Sudo]] - Admin session impersonation
 
 ### Dashboard
 - [[Client-Home]] - Main dashboard with service overview
